@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Quần Jeans Selvedge Blue">
+  <defs>
+    <!-- Warm Studio #F5F3EF Cyclorama Backdrop -->
+    <linearGradient id="studioBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="55%" stop-color="#F5F3EF"/>
+      <stop offset="100%" stop-color="#EAE4DA"/>
+    </linearGradient>
+    <radialGradient id="studioGlow" cx="0.46" cy="0.34" r="0.58">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#F5F3EF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#E7E1D7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Japanese Indigo Selvedge Denim Gradients -->
+    <linearGradient id="denimBase" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0%" stop-color="#27476E"/>
+      <stop offset="38%" stop-color="#1D395C"/>
+      <stop offset="76%" stop-color="#152B47"/>
+      <stop offset="100%" stop-color="#0F2037"/>
+    </linearGradient>
+    <linearGradient id="denimWaist" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#294A73"/>
+      <stop offset="55%" stop-color="#1D395C"/>
+      <stop offset="100%" stop-color="#142944"/>
+    </linearGradient>
+    <linearGradient id="legCylinderLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0B1626" stop-opacity="0.38"/>
+      <stop offset="35%" stop-color="#3B6AA0" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#4A7BB3" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#091321" stop-opacity="0.42"/>
+    </linearGradient>
+    <linearGradient id="legCylinderRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#091321" stop-opacity="0.42"/>
+      <stop offset="40%" stop-color="#4A7BB3" stop-opacity="0.23"/>
+      <stop offset="68%" stop-color="#3B6AA0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B1626" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="thighWash" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#7BA7D9" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#4A7BB3" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#1D395C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cuffWeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="45%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+
+    <!-- Classic 3x1 Indigo Denim Diagonal Twill Pattern -->
+    <pattern id="denimTwill" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(42)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#E2E8F0" stroke-width="0.9" stroke-opacity="0.065"/>
+      <line x1="3.5" y1="0" x2="3.5" y2="7" stroke="#091321" stroke-width="0.8" stroke-opacity="0.08"/>
+    </pattern>
+
+    <!-- Studio Shadows -->
+    <filter id="garmentShadow" x="-18%" y="-10%" width="136%" height="128%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#1C1917" flood-opacity="0.16"/>
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#1C1917" flood-opacity="0.08"/>
+    </filter>
+    <filter id="floorBlur" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+    <filter id="loopShadow" x="-20%" y="-10%" width="140%" height="130%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1.4" flood-color="#091321" flood-opacity="0.42"/>
+    </filter>
+
+    <clipPath id="denimClip">
+      <path d="M290 106 L510 106 C518 158 522 204 522 248 L527 498 L429 498 L402 249 Q400 244 398 249 L371 498 L273 498 L278 248 C278 204 282 158 290 106 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Studio Surface -->
+  <rect width="800" height="600" fill="url(#studioBg)"/>
+  <rect width="800" height="600" fill="url(#studioGlow)"/>
+
+  <!-- Ground Contact Shadows under Cuffs -->
+  <ellipse cx="322" cy="534" rx="64" ry="12" fill="#1C1917" fill-opacity="0.14" filter="url(#floorBlur)"/>
+  <ellipse cx="478" cy="534" rx="64" ry="12" fill="#1C1917" fill-opacity="0.14" filter="url(#floorBlur)"/>
+  <ellipse cx="400" cy="539" rx="176" ry="15" fill="#1C1917" fill-opacity="0.07" filter="url(#floorBlur)"/>
+
+  <!-- Denim Silhouette -->
+  <g filter="url(#garmentShadow)">
+    <!-- Back Waistband Interior & Red Selvedge Locker Loop Peek -->
+    <path d="M306 68 Q400 76 494 68 L500 78 L300 78 Z" fill="#13253D"/>
+    <path d="M312 70 Q400 77 488 70" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.35"/>
+
+    <!-- Denim Legs Base -->
+    <path d="M290 106 L510 106 C518 158 522 204 522 248 L527 498 L429 498 L402 249 Q400 244 398 249 L371 498 L273 498 L278 248 C278 204 282 158 290 106 Z" fill="url(#denimBase)"/>
+
+    <!-- Clipped Denim Wash, Twill & Stitching -->
+    <g clip-path="url(#denimClip)">
+      <!-- Cylindrical Leg Volume -->
+      <rect x="270" y="106" width="130" height="398" fill="url(#legCylinderLeft)"/>
+      <rect x="400" y="106" width="130" height="398" fill="url(#legCylinderRight)"/>
+
+      <!-- Subtle Thigh & Knee Wash Highlights -->
+      <ellipse cx="333" cy="264" rx="34" ry="118" fill="url(#thighWash)"/>
+      <ellipse cx="467" cy="264" rx="34" ry="118" fill="url(#thighWash)"/>
+
+      <!-- Subtle Whiskering Creases at Hip -->
+      <path d="M298 182 Q335 194 366 188" fill="none" stroke="#60A5FA" stroke-width="1.2" stroke-opacity="0.16"/>
+      <path d="M294 202 Q332 214 362 206" fill="none" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.13"/>
+      <path d="M502 182 Q465 194 434 188" fill="none" stroke="#60A5FA" stroke-width="1.2" stroke-opacity="0.16"/>
+      <path d="M506 202 Q468 214 438 206" fill="none" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.13"/>
+
+      <!-- Diagonal Denim Twill Texture -->
+      <rect x="270" y="106" width="260" height="398" fill="url(#denimTwill)"/>
+
+      <!-- Front Scoop Pockets with Double Amber Stitching -->
+      <path d="M286 108 Q326 144 280 178" fill="none" stroke="#0B1626" stroke-width="2.5" stroke-opacity="0.45"/>
+      <path d="M288 108 Q328 144 282 178" fill="none" stroke="#D97706" stroke-width="1.7" stroke-dasharray="3.5 2.5"/>
+      <path d="M292 108 Q333 146 286 181" fill="none" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.8" stroke-dasharray="3.5 2.5"/>
+
+      <path d="M514 108 Q474 144 520 178" fill="none" stroke="#0B1626" stroke-width="2.5" stroke-opacity="0.45"/>
+      <path d="M512 108 Q472 144 518 178" fill="none" stroke="#D97706" stroke-width="1.7" stroke-dasharray="3.5 2.5"/>
+      <path d="M508 108 Q467 146 514 181" fill="none" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.8" stroke-dasharray="3.5 2.5"/>
+
+      <!-- Coin / Watch Pocket (Right Hip) -->
+      <path d="M466 122 L494 120 L496 144 Q481 147 466 144 Z" fill="#18304F" stroke="#0B1626" stroke-width="0.9"/>
+      <path d="M467 124 L493 122 L495 143 Q481 146 467 143 Z" fill="none" stroke="#D97706" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+      <!-- Center J-Stitch Fly -->
+      <path d="M400 106 L400 222" stroke="#0B1626" stroke-width="2" stroke-opacity="0.55"/>
+      <path d="M400 106 L400 220 Q400 236 385 242" fill="none" stroke="#D97706" stroke-width="1.6" stroke-dasharray="3.5 2.5"/>
+      <path d="M396 106 L396 218 Q396 232 384 238" fill="none" stroke="#D97706" stroke-width="1.1" stroke-opacity="0.75" stroke-dasharray="3.5 2.5"/>
+
+      <!-- Outseam & Inseam Contrast Topstitching -->
+      <path d="M291 106 L275 498" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+      <path d="M509 106 L525 498" stroke="#D97706" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+      <path d="M398 249 L373 498" stroke="#D97706" stroke-width="1.1" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+      <path d="M402 249 L427 498" stroke="#D97706" stroke-width="1.1" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+
+      <!-- Copper Rivets at Pocket Stress Points -->
+      <g>
+        <circle cx="315" cy="138" r="2.6" fill="#B45309" stroke="#FCD34D" stroke-width="0.8"/>
+        <circle cx="288" cy="173" r="2.6" fill="#B45309" stroke="#FCD34D" stroke-width="0.8"/>
+        <circle cx="485" cy="138" r="2.6" fill="#B45309" stroke="#FCD34D" stroke-width="0.8"/>
+        <circle cx="512" cy="173" r="2.6" fill="#B45309" stroke="#FCD34D" stroke-width="0.8"/>
+        <circle cx="467" cy="123" r="2.3" fill="#B45309" stroke="#FCD34D" stroke-width="0.7"/>
+        <circle cx="494" cy="121" r="2.3" fill="#B45309" stroke="#FCD34D" stroke-width="0.7"/>
+      </g>
+    </g>
+
+    <!-- Cuffed Selvedge Hem Turn-ups (Showing Weft & Red Selvedge ID Tick) -->
+    <g>
+      <!-- Left Cuff -->
+      <path d="M271 495 L373 495 L371 524 Q322 528 273 524 Z" fill="url(#cuffWeft)" stroke="#475569" stroke-width="1"/>
+      <path d="M271 495 L373 495 L371 524 Q322 528 273 524 Z" fill="url(#denimTwill)" opacity="0.7"/>
+      <line x1="274" y1="517" x2="370" y2="517" stroke="#D97706" stroke-width="1.4" stroke-dasharray="3.5 2.5"/>
+      <!-- Red Selvedge Line ID on Outer Cuff Seam -->
+      <line x1="276" y1="497" x2="277" y2="522" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.85"/>
+
+      <!-- Right Cuff -->
+      <path d="M427 495 L529 495 L527 524 Q478 528 429 524 Z" fill="url(#cuffWeft)" stroke="#475569" stroke-width="1"/>
+      <path d="M427 495 L529 495 L527 524 Q478 528 429 524 Z" fill="url(#denimTwill)" opacity="0.7"/>
+      <line x1="430" y1="517" x2="526" y2="517" stroke="#D97706" stroke-width="1.4" stroke-dasharray="3.5 2.5"/>
+      <!-- Red Selvedge Line ID on Outer Cuff Seam -->
+      <line x1="523" y1="497" x2="522" y2="522" stroke="#DC2626" stroke-width="1.8" stroke-opacity="0.85"/>
+    </g>
+
+    <!-- Selvedge Denim Waistband -->
+    <path d="M295 72 Q400 80 505 72 L510 107 Q400 113 290 107 Z" fill="url(#denimWaist)" stroke="#0D1D33" stroke-width="1.1"/>
+    <path d="M295 72 Q400 80 505 72 L510 107 Q400 113 290 107 Z" fill="url(#denimTwill)"/>
+    <path d="M295 79 Q400 86 505 79" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 2.5"/>
+    <path d="M292 101 Q400 107 508 101" fill="none" stroke="#D97706" stroke-width="1.5" stroke-dasharray="4 2.5"/>
+
+    <!-- Oxidized Copper / Brass Donut Waist Button -->
+    <circle cx="400" cy="90" r="7.2" fill="#92400E" stroke="#FCD34D" stroke-width="1.3"/>
+    <circle cx="400" cy="90" r="4.8" fill="#B45309"/>
+    <circle cx="398.5" cy="88.5" r="1.4" fill="#FDE68A" fill-opacity="0.7"/>
+
+    <!-- Denim Belt Loops with Bar-Tack Stitching (5 loops) -->
+    <g filter="url(#loopShadow)">
+      <g>
+        <rect x="307" y="72" width="8.5" height="36" rx="2" fill="#234269" stroke="#0D1D33" stroke-width="0.9"/>
+        <line x1="308.5" y1="75" x2="314" y2="75" stroke="#D97706" stroke-width="1.2"/>
+        <line x1="308.5" y1="104" x2="314" y2="104" stroke="#D97706" stroke-width="1.2"/>
+      </g>
+      <g>
+        <rect x="351" y="75" width="8.5" height="36" rx="2" fill="#234269" stroke="#0D1D33" stroke-width="0.9"/>
+        <line x1="352.5" y1="78" x2="358" y2="78" stroke="#D97706" stroke-width="1.2"/>
+        <line x1="352.5" y1="107" x2="358" y2="107" stroke="#D97706" stroke-width="1.2"/>
+      </g>
+      <g>
+        <rect x="441" y="75" width="8.5" height="36" rx="2" fill="#234269" stroke="#0D1D33" stroke-width="0.9"/>
+        <line x1="442.5" y1="78" x2="448" y2="78" stroke="#D97706" stroke-width="1.2"/>
+        <line x1="442.5" y1="107" x2="448" y2="107" stroke="#D97706" stroke-width="1.2"/>
+      </g>
+      <g>
+        <rect x="485" y="72" width="8.5" height="36" rx="2" fill="#234269" stroke="#0D1D33" stroke-width="0.9"/>
+        <line x1="486.5" y1="75" x2="492" y2="75" stroke="#D97706" stroke-width="1.2"/>
+        <line x1="486.5" y1="104" x2="492" y2="104" stroke="#D97706" stroke-width="1.2"/>
+      </g>
+    </g>
+  </g>
+</svg>
