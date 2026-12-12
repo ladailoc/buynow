@@ -2,12 +2,13 @@ import { siteConfig } from '@/config/site';
 import type { Category, OrderDetail, OrderStatus, PaymentStatus, Product } from '@/types';
 
 async function requestJson<T>(path: string, init?: RequestInit): Promise<T> {
+  const headers: Record<string, string> = {
+    ...(init?.body ? { 'Content-Type': 'application/json' } : {}),
+    ...((init?.headers as Record<string, string>) || {}),
+  };
   const res = await fetch(`${siteConfig.apiBaseUrl}${path}`, {
     ...init,
-    headers: {
-      'Content-Type': 'application/json',
-      ...(init?.headers || {}),
-    },
+    headers,
     cache: 'no-store',
   });
   const data = await res.json().catch(() => ({}));
